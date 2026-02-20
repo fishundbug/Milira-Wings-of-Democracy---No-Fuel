@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Milira: Aurora No Fuel Cost</name>
+	<author>fishundbug</author>
+	<packageId>patch.auroranofuel</packageId>
+	<supportedVersions>
+		<li>1.6</li>
+	</supportedVersions>
+	<description>关闭"北极光"拦截器的燃料消耗。拦截投射物和鹞式战机投弹均不再消耗电池容量。</description>
+	<modDependencies>
+		<li>
+			<packageId>sleepycot.wingsofdemocracy</packageId>
+			<displayName>Milira: Wings of Democracy</displayName>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>sleepycot.wingsofdemocracy</li>
+	</loadAfter>
+</ModMetaData>

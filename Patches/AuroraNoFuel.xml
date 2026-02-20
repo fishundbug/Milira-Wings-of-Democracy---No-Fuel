@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- 关闭"北极光"拦截器普通拦截的燃料消耗 -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="Aurora_Interceptora"]/comps/li[@Class="PLAMilira.CompProperties_Antiballistic"]/consumeFuelAmount</xpath>
+		<value>
+			<consumeFuelAmount>0</consumeFuelAmount>
+		</value>
+	</Operation>
+
+	<!-- 关闭"北极光"拦截器鹞式战机拦截的燃料消耗 -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="Aurora_Interceptora"]/comps/li[@Class="PLAMilira.CompProperties_Antiballistic"]/consumeFuelAmountAntiAir</xpath>
+		<value>
+			<consumeFuelAmountAntiAir>0</consumeFuelAmountAntiAir>
+		</value>
+	</Operation>
+
+</Patch>
